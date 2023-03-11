@@ -1,4 +1,4 @@
-# Welcome to the the-real-airbnb-project wiki!
+# Welcome to the tree-house-bnb-project wiki!
 ```js
 store = {
   session: {},
